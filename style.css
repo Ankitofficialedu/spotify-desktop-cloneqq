@@ -1,0 +1,337 @@
+body {
+  background-color: black;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.navbar {
+  width: 100%;
+  height: 65px;
+  background-color: #121212;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo img {
+  height: 35px;
+}
+
+/* .nav-items svg {
+  cursor: pointer;
+  transition: 0.3s ease;
+} */
+
+.Search input {
+  font-size: medium;
+  width: 390px;
+  padding: 14px 20px;
+  padding-left: 45px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  background-color: #212020;
+  color: rgb(255, 255, 255);
+
+}
+
+.search-box {
+  position: absolute;
+  color: rgb(193, 185, 185);
+  font-size: 24px;
+  top: 8px;
+  padding: 11px;
+
+
+}
+
+.Search:hover input {
+  cursor: pointer;
+  transition: 1.5s;
+  background: rgb(46, 44, 44);
+}
+
+/* .search_icon i {
+  position: relative;
+  width: 280px;
+  left: 23px;
+} */
+
+.btn {
+  background-color: #121212;
+  font-size: large;
+  border: none;
+  outline: none;
+  color: rgb(202, 193, 193);
+
+}
+
+.btn:hover {
+  cursor: pointer;
+  border: black solid;
+  color: white;
+  font-size: larger;
+  border: none;
+}
+
+.btn1 {
+  background-color: #121212;
+  font-size: medium;
+  border: none;
+  outline: none;
+  color: rgb(202, 193, 193);
+  padding-left: 50px;
+}
+
+.btn1:hover {
+  cursor: pointer;
+  border: black solid;
+  color: white;
+  font-size: large;
+  border: none;
+}
+
+.Search:hover {
+  cursor: pointer;
+  transition: 1.5s;
+  background: rgb(46, 44, 44);
+  border: white 0.1px solid;
+
+}
+
+.Signup {
+  background-color: white;
+  font-size: large;
+  border: none;
+  outline: none;
+  color: black;
+  width: 95px;
+  border-radius: 23px;
+  height: 50px;
+  margin-left: 45px;
+  font-weight: bold;
+}
+
+.Signup:hover {
+  cursor: pointer;
+  border: black solid;
+  font-size: larger;
+  border: none;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 4px;
+}
+
+.left {
+  width: 27vw;
+  height: 50vw;
+  background: blue;
+  background-color: #121212;
+  border-radius: 6px;
+}
+
+.left h3 {
+  color: white;
+  font-style: normal;
+  padding: 18px;
+}
+
+.svg {
+  margin-top: -40px;
+  padding-left: 240px;
+  stroke: rgb(237, 230, 230);
+}
+
+.svg:hover {
+  cursor: pointer;
+  border: white solid;
+  border: none;
+}
+
+.main-box {
+  display: flex;
+  justify-content: center;
+  padding-top: 20px;
+}
+
+.create-playlist {
+  width: 22vw;
+  border-radius: 5px;
+  height: 9vw;
+  background-color: black;
+  padding: 12px;
+}
+
+.create-playlist p {
+  font-weight: bold;
+  font-family: sans-serif;
+}
+
+.small {
+  font-size: small;
+  padding-top: 9px;
+  font-family: sans-serif;
+}
+
+.button {
+  border-radius: 19px;
+  padding: 4px;
+  width: 8vw;
+  background-color: white;
+  border: none;
+  color: black;
+}
+
+/* 2nd box */
+.podcast {
+  width: 22vw;
+  font: bold;
+  border-radius: 5px;
+  height: 12vw;
+  background-color: black;
+  padding: 12px;
+  color: white;
+  font-family: sans-serif;
+
+}
+
+.main-box {
+  display: flex;
+  justify-content: center;
+  padding-top: 20px;
+}
+
+.create-playlist p {
+  color: white;
+  font-weight: bold;
+  font-family: sans-serif;
+}
+
+.small {
+  color: rgb(189, 172, 172);
+  font-size: small;
+  padding-top: 6px;
+}
+
+.button {
+  border-radius: 19px;
+  padding: 6px;
+  width: 12vw;
+  background-color: white;
+  border: none;
+  color: black;
+}
+
+.main-btn {
+  padding-top: 15px;
+}
+
+.right {
+  width: 80vw;
+  background-color: rgb(28, 27, 27);
+  border-radius: 8px;
+}
+
+.trending {
+  padding-top: 20px;
+  padding-left: 28px;
+  color: rgb(233, 228, 228);
+  font-family: sans-serif;
+}
+
+.section-2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-left: 18px;
+  margin-top: 17px;
+  max-height: 80vh;
+  overflow: scroll;
+}
+
+.images {
+  background-color: rgb(37, 35, 35);
+  width: 15vw;
+  height: 22vw;
+  border-radius: 8px;
+  padding: 6px;
+}
+
+.images img {
+  object-fit: cover;
+  width: 100%;
+  height: 15vw;
+  border-radius: 13px;
+}
+
+.images p {
+  margin-top: 3px;
+  color: white;
+  margin-left: 6px;
+  font-family: sans-serif;
+}
+
+.images .singer {
+  color: rgb(185, 177, 177);
+  margin-top: 5px;
+  font-size: small;
+}
+
+/* .play-btn {
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: #1DB954;
+  color: black;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: absolute;
+  bottom: 230px;
+  margin-left: 100px;
+}
+
+.play-btn .icon {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+} */
+ .playbar{
+  display: flex;
+  justify-content: center;
+  align-items:center;
+  margin-top: 95px;
+  gap: 13px;
+  width:100%;
+  color:white;
+  background-color:green;
+ }
+
+  .previous img{
+  width: 28px;
+  align-items: center;
+  
+ }
+  #circle img{
+  width: 25px;
+  align-items: center;
+  
+ }
+  .next img{
+  width: 28px;
+  align-items: center;
+  
+ }
